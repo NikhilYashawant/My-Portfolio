@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Nikhil Yashawant – Java Developer | Java Full Stack Developer</title>
+<meta name="claude:search" content="Personal portfolio of Nikhil Yashawant, a Java Developer and Java Full Stack Developer from Bengaluru. Violet and orange design with a gradient hero, skill cards, Spring Boot and React projects, training experience, education and contact links.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500&family=Plus+Jakarta+Sans:wght@600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#faf7ff;--surface:#fff;--ink:#1b1535;--muted:#5b5675;--line:#e6def5;--p:#6d28d9;--o:#f97316;--b:#0ea5e9;--g:#10b981;--tint:#f1e9ff;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#110d22;--surface:#1a1433;--ink:#f1ecff;--muted:#b3a9d1;--line:#2f2551;--p:#a78bfa;--tint:#241a45}}
+:root[data-theme="dark"]{--bg:#110d22;--surface:#1a1433;--ink:#f1ecff;--muted:#b3a9d1;--line:#2f2551;--p:#a78bfa;--tint:#241a45}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(76px + env(safe-area-inset-top,0px));color-scheme:light dark}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.65 "DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+h1,h2,h3{font-family:"Plus Jakarta Sans","Segoe UI",system-ui,sans-serif;margin:0;line-height:1.12}
+a:focus-visible{outline:3px solid var(--o);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+.nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:var(--bg);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
+.brand{flex:none;width:42px;height:42px;border-radius:13px;display:grid;place-items:center;background:linear-gradient(135deg,var(--p),var(--o));color:#fff;font:800 21px "Plus Jakarta Sans",sans-serif;text-decoration:none;box-shadow:0 6px 16px rgba(109,40,217,.3)}
+.nav nav{min-width:0}
+.nav ul{display:flex;gap:8px;list-style:none;margin:0;padding:4px 2px;overflow-x:auto}
+.nav ul a{display:flex;align-items:center;gap:8px;padding:7px 15px;border-radius:99px;color:color-mix(in srgb,var(--c) 75%,var(--ink));background:color-mix(in srgb,var(--c) 11%,var(--bg));border:1px solid color-mix(in srgb,var(--c) 32%,transparent);text-decoration:none;font-weight:500;font-size:15px;white-space:nowrap;transition:background .15s,color .15s}
+.nav ul a::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--c)}
+.nav ul a:hover{background:var(--c);border-color:var(--c);color:#fff}
+.nav ul a:hover::before{background:#fff}
+/* hero */
+.hero{margin-top:28px;border-radius:28px;padding:64px 56px;color:#fff;position:relative;overflow:hidden;display:grid;grid-template-columns:1.2fr .8fr;gap:32px;align-items:center;background:radial-gradient(circle at 85% 15%,rgba(249,115,22,.55),transparent 42%),radial-gradient(circle at 10% 100%,rgba(14,165,233,.4),transparent 45%),linear-gradient(135deg,#2e1065,#5b21b6 55%,#7c3aed)}
+.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(rgba(255,255,255,.13) 1.2px,transparent 1.4px) 0 0/22px 22px;opacity:.5;pointer-events:none}
+.hero>*{position:relative;z-index:1}
+.hello{margin:0 0 12px;color:#fcd9b8;font-weight:500}
+.hero h1{font-size:clamp(40px,6vw,66px);font-weight:800;letter-spacing:-.02em}
+.roles{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 32px}
+.roles span{padding:8px 18px;border-radius:99px;font:600 16px "Plus Jakarta Sans",sans-serif;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3)}
+.roles span:first-child{background:var(--o);border-color:var(--o);color:#fff}
+.links{display:flex;flex-wrap:wrap;gap:12px}
+.lk{display:inline-flex;align-items:center;gap:10px;padding:12px 20px 12px 14px;border-radius:14px;color:#fff;text-decoration:none;font-weight:500;border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.1);transition:transform .15s,background .15s}
+.lk:hover{transform:translateY(-2px);background:rgba(255,255,255,.2)}
+.lk .ic{width:34px;height:34px;border-radius:10px;display:grid;place-items:center;background:#fff}
+.lk svg{width:18px;height:18px}
+.lk.mail .ic{color:#c2410c}.lk.gh .ic{color:#24292f}.lk.in .ic{color:#0a66c2}
+.lk.mail{background:#fff;color:#1b1535;border-color:#fff}
+.lk.mail .ic{background:#ffedd5}
+.where{margin:24px 0 0;color:#e3d7ff;font-size:15px}
+.badge{position:relative;width:min(300px,100%);aspect-ratio:1;margin:0 auto}
+.badge .ring{position:absolute;inset:0;border-radius:50%;background:conic-gradient(from 200deg,#f97316,#fbbf24,#0ea5e9,#a78bfa,#f97316);padding:8px}
+.badge .ring div{width:100%;height:100%;border-radius:50%;background:#2a0f5e;display:grid;place-items:center;font:800 88px "Plus Jakarta Sans",sans-serif;letter-spacing:-.04em}
+.chip{position:absolute;padding:7px 14px;border-radius:99px;font:600 14px "Plus Jakarta Sans",sans-serif;background:#fff;color:#2e1065;box-shadow:0 8px 20px rgba(0,0,0,.25);animation:fl 5s ease-in-out infinite}
+.c1{top:2%;left:-8%;color:#c2410c}.c2{top:20%;right:-12%;color:#15803d;animation-delay:-1.5s}.c3{bottom:14%;left:-12%;color:#0369a1;animation-delay:-3s}.c4{bottom:0;right:-4%;animation-delay:-2s}
+@keyframes fl{50%{transform:translateY(-8px)}}
+@media (prefers-reduced-motion:reduce){.chip{animation:none}html{scroll-behavior:auto}.lk{transition:none}}
+/* sections */
+section{padding-top:88px}
+.h{display:flex;align-items:center;gap:14px;margin-bottom:30px}
+.h::before{content:"";width:8px;height:34px;border-radius:4px;background:linear-gradient(var(--p),var(--o))}
+h2{font-size:clamp(28px,4vw,38px);font-weight:800;letter-spacing:-.01em}
+.about{background:var(--surface);border:1px solid var(--line);border-radius:24px;padding:40px;position:relative}
+.about p{margin:0;font-size:19px;line-height:1.75;max-width:52em}
+/* skills */
+.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.sk{background:var(--surface);border:1px solid var(--line);border-top:5px solid var(--c);border-radius:18px;padding:24px}
+.sk h3{font-size:19px;margin-bottom:14px;color:var(--c)}
+.sk ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.sk li{padding:5px 12px;border-radius:99px;font-size:14.5px;background:color-mix(in srgb,var(--c) 12%,var(--surface));border:1px solid color-mix(in srgb,var(--c) 28%,transparent)}
+/* projects */
+.projects{display:grid;gap:22px}
+.proj{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:30px 32px 30px 38px;position:relative;overflow:hidden;display:grid;grid-template-columns:1fr auto;gap:24px;align-items:start}
+.proj::before{content:"";position:absolute;left:0;top:0;bottom:0;width:8px;background:var(--c)}
+.proj h3{font-size:23px;margin-bottom:10px}
+.proj ul{margin:0 0 16px;padding-left:20px;color:var(--muted)}
+.proj li{margin-bottom:5px}
+.tags{display:flex;flex-wrap:wrap;gap:8px}
+.tags span{padding:4px 12px;border-radius:8px;font-size:13.5px;font-weight:500;background:var(--tint);color:var(--p)}
+.gh{display:inline-flex;align-items:center;gap:8px;padding:10px 16px;border-radius:12px;background:var(--ink);color:var(--bg);text-decoration:none;font-weight:500;font-size:15px;white-space:nowrap}
+.gh svg{width:17px;height:17px}
+.gh:hover{background:var(--c);color:#fff}
+/* experience */
+.exp{border-radius:24px;padding:36px;color:#fff;background:linear-gradient(120deg,#0c4a6e,#0369a1 60%,#0ea5e9);position:relative;overflow:hidden;display:grid;grid-template-columns:230px 1fr;gap:36px}
+.exp::after{content:"";position:absolute;right:-60px;bottom:-60px;width:240px;height:240px;border-radius:50%;border:34px solid rgba(255,255,255,.08)}
+.exp>*{position:relative;z-index:1}
+.when{align-self:start;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);border-radius:18px;padding:20px}
+.when b{display:block;font:800 28px "Plus Jakarta Sans",sans-serif;line-height:1.15}
+.when span{display:block;margin-top:8px;color:#bae6fd;font-size:15px}
+.exp h3{font-size:25px;margin-bottom:4px}
+.org{margin:0 0 16px;color:#bae6fd}
+.exp ul{margin:0;padding-left:20px;max-width:40em}
+.exp li{margin-bottom:8px}
+/* education */
+.edu{display:grid;grid-template-columns:1fr;gap:22px}
+.deg{background:var(--surface);border:2px dashed var(--p);border-radius:24px;padding:32px;display:flex;gap:28px;align-items:center}
+.cg{flex:none;width:132px;height:132px;border-radius:50%;background:conic-gradient(var(--o) 86%,var(--line) 0);display:grid;place-items:center}
+.cg div{width:104px;height:104px;border-radius:50%;background:var(--surface);display:grid;place-items:center;text-align:center;font:800 30px/1 "Plus Jakarta Sans",sans-serif}
+.cg small{display:block;margin-top:4px;font:500 12px "DM Sans",sans-serif;color:var(--muted)}
+.deg h3{font-size:21px;margin-bottom:8px}
+.deg p{margin:0;color:var(--muted)}
+.deg .yr{display:inline-block;margin-top:12px;padding:4px 12px;border-radius:99px;background:var(--tint);color:var(--p);font-weight:500;font-size:14px}
+.certs{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.cert{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:20px 22px;display:flex;gap:16px;align-items:center}
+.cert i{flex:none;width:44px;height:44px;border-radius:12px;display:grid;place-items:center;font:800 18px "Plus Jakarta Sans",sans-serif;color:#fff;font-style:normal;background:var(--c)}
+.cert b{display:block;font-family:"Plus Jakarta Sans",sans-serif}
+.cert span{color:var(--muted);font-size:15px}
+/* contact */
+.contact{border-radius:28px;padding:52px;color:#fff;background:radial-gradient(circle at 90% 0,rgba(249,115,22,.5),transparent 45%),linear-gradient(135deg,#2e1065,#6d28d9);text-align:center}
+.contact h2{margin-bottom:10px}
+.contact h2::before{display:none}
+.contact p{margin:0 auto 30px;max-width:32em;color:#e3d7ff}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;text-align:left}
+.cc{display:flex;align-items:center;gap:14px;padding:18px;border-radius:18px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.28);color:#fff;text-decoration:none;min-width:0;transition:transform .15s,background .15s}
+.cc:hover{transform:translateY(-3px);background:rgba(255,255,255,.2)}
+.cc .ic{flex:none;width:48px;height:48px;border-radius:14px;background:#fff;display:grid;place-items:center}
+.cc svg{width:24px;height:24px}
+.cc small{display:block;color:#e3d7ff;font-size:13px}
+.cc strong{display:block;font-weight:500;font-size:15px;overflow-wrap:anywhere}
+footer{padding:44px 0 36px;text-align:center;color:var(--muted);font-size:14px}
+@media (max-width:860px){
+.hero{grid-template-columns:1fr;padding:40px 26px}
+.badge{width:220px;margin-top:12px}.badge .ring div{font-size:64px}
+.chip{font-size:12px;padding:5px 10px}.c1{left:-4%}.c2{right:-4%}.c3{left:-4%}
+.skills,.edu,.cards,.exp,.certs{grid-template-columns:1fr}
+.proj{grid-template-columns:1fr;padding:26px 22px 26px 28px}
+.deg{flex-direction:column;text-align:center}
+.about{padding:28px 24px}.about p{font-size:17px}
+.contact{padding:36px 22px}
+section{padding-top:64px}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="i-mail" viewBox="0 0 24 24"><rect x="2.5" y="5" width="19" height="14" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3.5 7.5l8.5 6 8.5-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-gh" viewBox="0 0 24 24"><path fill="currentColor" d="M12 .3a12 12 0 00-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 016 0c2.3-1.5 3.3-1.2 3.3-1.2.7 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0012 .3"/></symbol>
+<symbol id="i-in" viewBox="0 0 24 24"><path fill="currentColor" d="M20.4 20.5h-3.6v-5.6c0-1.3 0-3-1.9-3s-2.1 1.4-2.1 2.9v5.7H9.4V9h3.4v1.6c.5-.9 1.6-1.9 3.4-1.9 3.6 0 4.3 2.4 4.3 5.5v6.3zM5.3 7.4a2.1 2.1 0 110-4.1 2.1 2.1 0 010 4.1zm1.8 13.1H3.6V9h3.5v11.5zM22.2 0H1.8C.8 0 0 .8 0 1.7v20.6c0 .9.8 1.7 1.8 1.7h20.4c1 0 1.8-.8 1.8-1.7V1.7C24 .8 23.2 0 22.2 0z"/></symbol>
+</svg>
+
+<header class="nav"><div class="wrap">
+<a class="brand" href="#top" aria-label="Back to top">N</a>
+<nav aria-label="Sections"><ul>
+<li style="--c:#6d28d9"><a href="#about">About</a></li><li style="--c:#c2410c"><a href="#skills">Skills</a></li><li style="--c:#0369a1"><a href="#projects">Projects</a></li><li style="--c:#047857"><a href="#experience">Experience</a></li><li style="--c:#be185d"><a href="#education">Education</a></li><li style="--c:#b45309"><a href="#certificates">Certificates</a></li><li style="--c:#4338ca"><a href="#contact">Contact</a></li>
+</ul></nav></div></header>
+
+<main id="top" class="wrap">
+<div class="hero">
+<div>
+<p class="hello">Hi, I’m</p>
+<h1>Nikhil Yashawant</h1>
+<div class="roles"><span>Java Developer</span><span>Java Full Stack Developer</span></div>
+<div class="links">
+<a class="lk mail" href="mailto:nikhilyashawant01@gmail.com"><span class="ic"><svg><use href="#i-mail"/></svg></span>Email me</a>
+<a class="lk gh" href="https://github.com/NikhilYashawant" target="_blank" rel="noopener"><span class="ic"><svg><use href="#i-gh"/></svg></span>GitHub</a>
+<a class="lk in" href="https://linkedin.com/in/nikhil-yashawant" target="_blank" rel="noopener"><span class="ic"><svg><use href="#i-in"/></svg></span>LinkedIn</a>
+</div>
+<p class="where">Bengaluru, Karnataka</p>
+</div>
+<div class="badge" aria-hidden="true">
+<div class="ring"><div>NY</div></div>
+<span class="chip c1">Java</span><span class="chip c2">Spring Boot</span><span class="chip c3">React.js</span><span class="chip c4">PostgreSQL</span>
+</div>
+</div>
+
+<section id="about">
+<div class="h"><h2>About me</h2></div>
+<div class="about"><p>Computer Science Engineering graduate with hands-on experience in Java, Spring Boot, React.js, PostgreSQL, and RESTful API development through internship and projects. Strong foundation in OOP, Collections, JDBC, and SQL, with knowledge of full-stack development. Seeking a Java Full Stack Developer role to build scalable web applications and contribute to software development teams.</p></div>
+</section>
+
+<section id="skills">
+<div class="h"><h2>Technical skills</h2></div>
+<div class="skills">
+<div class="sk" style="--c:#c2410c"><h3>Core Java</h3><ul><li>Methods</li><li>OOPs</li><li>String</li><li>Exception Handling</li><li>Collection</li><li>Generics</li><li>Streams</li><li>Wrapper classes</li><li>Interfaces</li></ul></div>
+<div class="sk" style="--c:#6d28d9"><h3>Spring Framework</h3><ul><li>Spring Core</li><li>Spring Data JPA</li><li>Spring Boot</li><li>Spring MVC</li><li>Spring Security</li><li>Spring Cloud</li><li>Microservices</li><li>Hibernate</li><li>Maven</li></ul></div>
+<div class="sk" style="--c:#047857"><h3>REST APIs</h3><ul><li>CRUD design</li><li>HTTP methods</li><li>JWT auth</li><li>ResponseEntity</li><li>@ControllerAdvice</li><li>Pagination</li><li>Swagger/OpenAPI</li></ul></div>
+<div class="sk" style="--c:#0369a1"><h3>Frontend</h3><ul><li>React.js</li><li>JavaScript</li><li>HTML5</li><li>CSS3</li></ul></div>
+<div class="sk" style="--c:#be185d"><h3>Databases</h3><ul><li>Oracle SQL</li><li>PostgreSQL</li><li>JDBC</li><li>Joins</li><li>Subqueries</li><li>GROUP BY</li><li>Constraints</li></ul></div>
+<div class="sk" style="--c:#4338ca"><h3>Tools</h3><ul><li>Git</li><li>GitHub</li><li>Postman</li><li>IntelliJ IDEA</li><li>Eclipse</li><li>VS Code</li></ul></div>
+</div>
+</section>
+
+<section id="projects">
+<div class="h"><h2>Projects</h2></div>
+<div class="projects">
+<article class="proj" style="--c:#f97316">
+<div><h3>Smart Queue Management System</h3>
+<ul><li>Web-based system to manage customer tokens, departments, counters and staff assignments.</li><li>REST APIs with Spring Boot and Spring Data JPA for token generation and queue management.</li><li>Role-based access for Admin, Staff and Customer.</li></ul>
+<div class="tags"><span>Java</span><span>Spring Boot</span><span>PostgreSQL</span><span>WebSocket</span></div></div>
+<a class="gh" href="https://github.com/NikhilYashawant" target="_blank" rel="noopener"><svg><use href="#i-gh"/></svg>View project</a>
+</article>
+<article class="proj" style="--c:#6d28d9">
+<div><h3>Car Rental Management System</h3>
+<ul><li>Full-stack car rental application with a React.js front end and Spring Boot back end.</li><li>REST APIs to manage customer details, vehicle information and car bookings.</li><li>User login and registration with JWT-based authentication.</li></ul>
+<div class="tags"><span>Java</span><span>Spring Boot</span><span>React.js</span><span>PostgreSQL</span></div></div>
+<a class="gh" href="https://github.com/NikhilYashawant" target="_blank" rel="noopener"><svg><use href="#i-gh"/></svg>View project</a>
+</article>
+<article class="proj" style="--c:#0ea5e9">
+<div><h3>DearApp</h3>
+<ul><li>Matchmaking application with user registration, login and profile management.</li><li>Matching feature built with Java Streams and Collections, based on interests, age and gender.</li></ul>
+<div class="tags"><span>Java</span><span>Spring Boot</span><span>Spring Data JPA</span><span>PostgreSQL</span></div></div>
+<a class="gh" href="https://github.com/NikhilYashawant" target="_blank" rel="noopener"><svg><use href="#i-gh"/></svg>View project</a>
+</article>
+</div>
+</section>
+
+<section id="experience">
+<div class="h"><h2>Training and internship</h2></div>
+<div class="exp">
+<div class="when"><b>Jan 2026 – Aug 2026</b><span>Bengaluru</span></div>
+<div>
+<h3>Java Full Stack Development Trainee</h3>
+<p class="org">JSPiders, Bengaluru</p>
+<ul><li>Hands-on training in Core Java, Collections, JDBC, Hibernate/JPA, Spring Core, Spring Data JPA, Spring Boot and REST API development.</li><li>Applied each topic through practical backend exercises.</li></ul>
+</div>
+</div>
+</section>
+
+<section id="education">
+<div class="h"><h2>Education</h2></div>
+<div class="edu">
+<div class="deg">
+<div class="cg"><div><span>8.60<small>CGPA / 10</small></span></div></div>
+<div><h3>Bachelor of Engineering in Computer Science</h3><p>Hirasugar Institute of Technology, Nidasoshi</p><span class="yr">2022 – 2026</span></div>
+</div>
+</div>
+</section>
+
+<section id="certificates">
+<div class="h"><h2>Certificates</h2></div>
+<div class="certs">
+<div class="cert" style="--c:#c2410c"><i>J</i><div><b>Java Programming</b><span>Infosys Springboard</span></div></div>
+<div class="cert" style="--c:#047857"><i>S</i><div><b>SQL and Database Management</b><span>Simplilearn</span></div></div>
+</div>
+</section>
+
+<section id="contact">
+<div class="contact">
+<h2>Let’s work together</h2>
+<p>I’m looking for a Java Developer or Java Full Stack Developer role. Reach out on any of these.</p>
+<div class="cards">
+<a class="cc" href="mailto:nikhilyashawant01@gmail.com"><span class="ic" style="color:#c2410c"><svg><use href="#i-mail"/></svg></span><span style="min-width:0"><small>Email</small><strong>nikhilyashawant01@gmail.com</strong></span></a>
+<a class="cc" href="https://github.com/NikhilYashawant" target="_blank" rel="noopener"><span class="ic" style="color:#24292f"><svg><use href="#i-gh"/></svg></span><span style="min-width:0"><small>GitHub</small><strong>NikhilYashawant</strong></span></a>
+<a class="cc" href="https://linkedin.com/in/nikhil-yashawant" target="_blank" rel="noopener"><span class="ic" style="color:#0a66c2"><svg><use href="#i-in"/></svg></span><span style="min-width:0"><small>LinkedIn</small><strong>nikhil-yashawant</strong></span></a>
+</div>
+</div>
+</section>
+</main>
+<footer>© 2026 Nikhil Yashawant · Bengaluru, India</footer>
+</body>
+</html>
